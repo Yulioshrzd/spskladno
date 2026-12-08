@@ -1,17 +1,6 @@
-oblibene_filmy = ["Matrix", "Logan"]
-
-film1 = input("Zadej 1. nazev filmu: ")
-film2 = input("Zadej 2. nazev filmu: ")
-film3 = input("Zadej 3. nazev filmu: ")
-
-oblibene_filmy.append(film1)
-oblibene_filmy.append(film2)
-oblibene_filmy.append(film3)
-
-print("Tvoje nejoblibenejsi filmy jsou: ")
-for film in oblibene_filmy:
-    print(film)
-
-print()
-print(f"Tvoje oblibene filmy je {len(oblibene_filmy)}")
-
+for kamarad in ["Adam", "Bert", "Cyril", "Dan"]:
+    print("Můj kamarád je:", kamarad)
+    if kamarad == "Bert":
+        break  # po Bertovi končíme
+print("Konec")
+Yulioshrzd

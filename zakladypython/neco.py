@@ -1,9 +1,10 @@
-vek = int(input("Kolik ti je let?: "))
-student = input("Jseš student školy? (ano/ne): ")
-doprovod = input("Máš doprovod dospělého? (ano/ne): ")
-zakaz_vstupu = input("Máš zakaz vstupu? (ano/ne): ")
-
-if vek >= 15 and student == "ano" and doprovod == "ano" and zakaz_vstupu == "ne":
-    print("Vstup povolen.")
-else:
-    print("Vstup neni povolen")
+x = 0  # tento řádek neměňte
+while True:  # tento řádek neměňte
+# Váš kód sem 👇
+    x += 1
+    if x > 20:
+        break
+    if x < 2 or x % 2 != 0:
+        continue
+    print(x)
+print("Hotovo")

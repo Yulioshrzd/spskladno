@@ -1,10 +1,11 @@
-x = 0  # tento řádek neměňte
-while True:  # tento řádek neměňte
-# Váš kód sem 👇
-    x += 1
-    if x > 20:
-        break
-    if x < 2 or x % 2 != 0:
+x = 1
+while True:
+    if x % 3 == 0:
+        print("Fizz")
+        x += 1
         continue
-    print(x)
-print("Hotovo")
+    elif x % 7 == 0:
+        print(f"Stop na cisle {x}")
+        break
+print(x)
+x += 1
